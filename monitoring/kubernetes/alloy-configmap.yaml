@@ -14,9 +14,9 @@ data:
       role = "pod"
     }
 
-    loke.source.kubernetes "pods" {
+    loki.source.kubernetes "pods" {
       targets = discovery.kubernetes.pods.targets
-      forward_to = [loke.write.loke.receiver]
+      forward_to = [loki.write.loki.receiver]
     }
 
     loki.write "loki" {
